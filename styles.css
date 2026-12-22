@@ -237,6 +237,60 @@ select { appearance: none; background-image: linear-gradient(45deg, transparent 
 .footer-mark { font-family: var(--display); font-weight: 900; font-size: clamp(3rem, 10vw, 7rem); text-transform: uppercase; line-height: .9; margin-bottom: 1rem; }
 .footer-small { color: var(--fog); font-size: .9rem; margin-top: 2rem; }
 
+
+/* ---------- About ---------- */
+.about-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(2rem, 5vw, 5rem); }
+
+/* ---------- Highlights ---------- */
+.hl-feature { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 3.5rem; }
+.hl-big { border-top: 2px solid var(--gold); padding-top: 1.5rem; }
+.hl-num { display: block; font-family: var(--display); font-weight: 900; font-size: clamp(4.5rem, 11vw, 9rem); line-height: .85; color: var(--gold); }
+.hl-num.hl-word { font-size: clamp(3.5rem, 8vw, 6.5rem); }
+.hl-cap { display: block; margin-top: 1rem; max-width: 36ch; }
+.credits { margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+.credits dt { font-family: var(--display); font-weight: 700; font-size: 1.6rem; text-transform: uppercase; margin-bottom: .4rem; }
+.credits dd { margin: 0; color: var(--fog); }
+
+/* ---------- Discography ---------- */
+.disco { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(2rem, 5vw, 5rem); }
+.sub { font-family: var(--body); font-weight: 600; font-size: 1rem; color: var(--gold); margin: 0 0 1.25rem; }
+.releases { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
+.release { display: flex; align-items: center; gap: 1.25rem; }
+.release strong { display: block; font-family: var(--display); font-weight: 800; font-size: 2rem; text-transform: uppercase; line-height: 1; }
+.release div span { color: var(--fog); font-size: .95rem; }
+.cover { flex: none; width: 5.5rem; aspect-ratio: 1; display: grid; place-items: center; font-family: var(--display); font-weight: 900; font-size: 1.4rem; letter-spacing: .05em; border: 1px solid var(--line); }
+.cover.c1 { background: radial-gradient(circle at 30% 30%, #3a2e12, #000 75%); color: var(--gold); }
+.cover.c2 { background: var(--bone); color: var(--black); }
+.cover.c3 { background: repeating-linear-gradient(135deg, #161b22 0 6px, #000 6px 12px); color: var(--bone); }
+.tracks { list-style: none; counter-reset: t; padding: 0; margin: 0; border-top: 1px solid var(--line); }
+.tracks li { padding: 1rem 0; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; }
+.tracks strong { font-weight: 600; }
+.tracks span { color: var(--gold); font-size: .9rem; white-space: nowrap; }
+.listen { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 3rem; }
+
+/* ---------- Services extra ---------- */
+.remote { color: var(--fog); margin-bottom: 1.5rem; }
+
+/* ---------- Quotes ---------- */
+.quotes { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 5vw, 5rem); background: var(--steel); border-top: none; }
+.quote { margin: 0; }
+.quote blockquote { margin: 0 0 1rem; font-family: var(--display); font-weight: 700; font-size: clamp(1.8rem, 3.4vw, 2.8rem); line-height: 1.05; text-transform: uppercase; }
+.quote blockquote::before { content: "\201C"; color: var(--gold); }
+.quote blockquote::after { content: "\201D"; color: var(--gold); }
+.quote figcaption { color: var(--fog); }
+
+/* ---------- Connect ---------- */
+.socials { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.socials li > * { display: block; padding: 1.5rem; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); text-decoration: none; font-size: 1.15rem; height: 100%; }
+.socials a:hover { background: var(--gold); color: var(--black); }
+.socials span { display: block; font-size: .85rem; color: var(--fog); margin-bottom: .25rem; }
+.socials a:hover span { color: var(--black); }
+
+@media (max-width: 900px) {
+  .about-grid, .hl-feature, .credits, .disco, .quotes { grid-template-columns: 1fr; }
+  .socials { grid-template-columns: 1fr 1fr; }
+}
+
 /* ---------- Responsive ---------- */
 @media (max-width: 900px) {
   .menu-toggle { display: inline-block; }

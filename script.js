@@ -34,8 +34,8 @@ document.querySelectorAll('form[data-form]').forEach((form) => {
     }
     note.classList.remove('error');
     note.textContent = form.dataset.form === 'signup'
-      ? "You're on the list. We'll email you when Crown Heavy drops."
-      : 'Inquiry sent. The team will reply by email.';
+      ? "You're on the list."
+      : 'Inquiry sent. PlentyDa1 will reply by email with rates and availability.';
     form.reset();
   });
 });
