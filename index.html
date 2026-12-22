@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PlentyDa1 | Artist, Producer &amp; Audio Engineer in Austin, TX</title>
-  <meta name="description" content="PlentyDa1 is an independent hip-hop artist, beatmaker (prod. Plentiful) and audio engineer from Killeen, based in Austin, Texas. Recording, mixing, mastering and custom beats.">
-  <meta property="og:title" content="PlentyDa1 | Artist, Producer, Audio Engineer">
+  <title>PlentyDa1 | Artist, Producer &amp; Audio Engineer, Austin TX</title>
+  <meta name="description" content="PlentyDa1 (Plenty Da Method, prod. Plentiful): independent hip-hop artist, beatmaker and audio engineer from Killeen, based in Austin, Texas. Grammy U mentee 2026–2027. Recording, mixing, mastering and custom beats.">
+  <meta property="og:title" content="PlentyDa1">
   <meta property="og:description" content="Killeen roots. Austin sound. Industry ready.">
   <meta name="theme-color" content="#000000">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;900&family=Familjen+Grotesk:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Familjen+Grotesk:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -20,118 +20,246 @@
     <a class="wordmark" href="#top" aria-label="PlentyDa1 home">PlentyDa1</a>
     <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav id="site-nav" class="site-nav" aria-label="Main">
-      <a href="#about">About</a>
-      <a href="#highlights">Highlights</a>
+      <a href="#story">Story</a>
       <a href="#music">Music</a>
-      <a href="#services">Studio</a>
-      <a href="#connect">Connect</a>
+      <a href="#visuals">Visuals</a>
+      <a href="#studio">Studio</a>
+      <a href="#merch">Merch</a>
+      <a href="#press">Press</a>
       <a class="nav-cta" href="#booking">Book</a>
     </nav>
   </header>
 
   <main id="main">
-    <!-- HERO -->
+
+    <!-- HERO: the Overseer feed -->
     <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="lens" aria-hidden="true">
-        <div class="lens-ring r1"></div>
-        <div class="lens-ring r2"></div>
-        <div class="lens-ring r3"></div>
-        <div class="iris"><div class="pupil"></div></div>
-        <div class="crosshair"></div>
+      <div class="feed" aria-hidden="true">
+        <span class="corner tl"></span><span class="corner tr"></span>
+        <span class="corner bl"></span><span class="corner br"></span>
+        <p class="hud hud-tl"><i class="rec"></i>REC&nbsp;&nbsp;Overseer cam 01</p>
+        <p class="hud hud-tr" data-timecode>00:00:00:00</p>
+        <p class="hud hud-bl">30.2672° N&nbsp;&nbsp;97.7431° W</p>
+        <p class="hud hud-br">Austin, Texas</p>
+        <div class="lens">
+          <div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div>
+          <div class="iris"><div class="pupil"></div></div>
+        </div>
       </div>
+
       <div class="hero-copy">
-        <p class="hero-kicker">Artist · Producer · Audio Engineer</p>
-        <h1 id="hero-title" class="hero-title">Plenty<br>Da1</h1>
-        <p class="hero-sub">Killeen roots. Austin sound. Industry ready.</p>
-        <div class="hero-actions">
+        <p class="roles">Artist <span>/</span> Producer <span>/</span> Audio Engineer</p>
+        <h1 id="hero-title" class="hero-title"><span>Plenty</span><span>Da1</span></h1>
+        <p class="tagline">Killeen roots. Austin sound. Industry ready.</p>
+        <div class="actions">
           <a class="btn btn-gold" href="#music">Listen to latest music</a>
-          <a class="btn btn-ghost" href="#booking" data-inquiry="Recording & engineering session">Book studio / beats</a>
+          <a class="btn btn-line" href="#booking">Book studio / beats</a>
         </div>
       </div>
-      <p class="hero-coords" aria-hidden="true">Austin, TX · 30.2672° N, 97.7431° W</p>
+
+      <div class="meter" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      </div>
     </section>
 
-    <!-- ABOUT -->
-    <section class="scene about" id="about" aria-labelledby="about-title">
-      <h2 id="about-title" class="display">About</h2>
-      <div class="about-grid">
-        <p class="lede">PlentyDa1, also known as Plenty Da Method and by his producer alias Plentiful, is an independent hip-hop artist, beatmaker and audio engineer based in Austin, Texas.</p>
+    <!-- TICKER -->
+    <div class="ticker" aria-label="Highlights">
+      <div class="ticker-track">
+        <span>Grammy U mentee 2026–2027</span><span>80,000+ streams on “RESPECT MY CRAFT”</span><span>Engineer for Lil Migo</span><span>Underground Voices Live roster</span><span>Prod. Plentiful</span><span>Crown Heavy incoming</span>
+        <span aria-hidden="true">Grammy U mentee 2026–2027</span><span aria-hidden="true">80,000+ streams on “RESPECT MY CRAFT”</span><span aria-hidden="true">Engineer for Lil Migo</span><span aria-hidden="true">Underground Voices Live roster</span><span aria-hidden="true">Prod. Plentiful</span><span aria-hidden="true">Crown Heavy incoming</span>
+      </div>
+    </div>
+
+    <!-- STORY -->
+    <section class="section story" id="story" aria-labelledby="story-title">
+      <div class="story-head">
+        <h2 id="story-title" class="h2">The story,<br>as it was watched</h2>
+        <div class="story-lede">
+          <p class="lede">PlentyDa1, also known as Plenty Da Method and by his producer alias Plentiful, is an independent hip-hop artist, beatmaker and audio engineer based in Austin, Texas.</p>
+          <p>He built his career on doing it all himself: writing, recording, producing and engineering his own records while helping other artists raise their sound. His music blends modern trap percussion, melodic underground rap and R&amp;B undertones, and it's about the independent grind, loyalty and relentless self-belief.</p>
+        </div>
+      </div>
+
+      <ol class="log">
+        <li>
+          <p class="log-meta"><span>Killeen, TX</span><span>Middle school</span></p>
+          <p class="log-text">Starts making beats. A church mentor puts him behind a mixing board at 13, and he teaches himself the rest.</p>
+        </li>
+        <li>
+          <p class="log-meta"><span>Killeen, TX</span><span>2021</span></p>
+          <p class="log-text">Releases <em>The Good Days</em>.</p>
+        </li>
+        <li>
+          <p class="log-meta"><span>Killeen, TX</span><span>2022</span></p>
+          <p class="log-text">Opens his first home studio, Panda's Den, and commits to music full time.</p>
+        </li>
+        <li>
+          <p class="log-meta"><span>Dallas, TX</span><span>2023</span></p>
+          <p class="log-text">Records and mixes for clients across Killeen, Arlington, Dallas and Fort Worth.</p>
+        </li>
+        <li>
+          <p class="log-meta"><span>Austin, TX</span><span>2024–2025</span></p>
+          <p class="log-text">Moves to Austin. Joins the Underground Voices Live roster as artist and engineer, and engineers records for Memphis rap standout Lil Migo.</p>
+        </li>
+        <li>
+          <p class="log-meta"><span>Austin, TX</span><span>2026</span></p>
+          <p class="log-text">Drops <em>EVOLUTION</em>, <em>TRIMMEST</em> and <em>Behind Closed Doors</em>. Selected for the Recording Academy Texas Chapter's Grammy U Mentorship Program, 2026–2027.</p>
+        </li>
+        <li class="log-next">
+          <p class="log-meta"><span>Next</span></p>
+          <p class="log-text"><em>Crown Heavy</em>, the official album.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- PROOF -->
+    <section class="section proof" aria-labelledby="proof-title">
+      <h2 id="proof-title" class="visually-hidden">Highlights and credits</h2>
+      <div class="proof-big">
+        <div class="stat">
+          <p class="stat-num">80K+</p>
+          <p>Spotify streams on breakout single “RESPECT MY CRAFT”.</p>
+        </div>
+        <div class="stat">
+          <p class="stat-num stat-word">Grammy&nbsp;U</p>
+          <p>Mentee, 2026–2027. Selected by the Recording Academy Texas Chapter for mentorship and industry development.</p>
+        </div>
+      </div>
+      <div class="credit-wall">
         <div>
-          <p>Originally from Killeen, TX, he started making beats in middle school and built his career on doing it all himself: writing, recording, producing and engineering his own records while helping other artists raise their sound.</p>
-          <p>His music blends modern trap percussion, melodic underground rap and R&amp;B undertones, and it's about the independent grind, loyalty and relentless self-belief. Selected for the 2026–2027 Recording Academy Grammy U Mentorship Program (Texas), he connects Central Texas's underground scene with mainstream industry standards.</p>
+          <h3>Engineering credits</h3>
+          <p><strong>Lil Migo</strong> “#8” ft. Lil Bubbaa</p>
+          <p><strong>Marvel</strong></p>
+        </div>
+        <div>
+          <h3>Production credits</h3>
+          <p><strong>Kay Rixann</strong> “Free Smoke”</p>
+          <p><strong>GirlHeFunny1x</strong></p>
+          <p><strong>Yonaa.bae</strong></p>
+        </div>
+        <div>
+          <h3>Austin scene</h3>
+          <p><strong>Underground Voices Live</strong> official roster</p>
+          <p><strong>The Step Up</strong> production</p>
+          <p><strong>NO CIVILIANS CYPHER</strong> production</p>
         </div>
       </div>
-    </section>
-
-    <!-- HIGHLIGHTS -->
-    <section class="scene highlights" id="highlights" aria-labelledby="hl-title">
-      <h2 id="hl-title" class="display">Highlights</h2>
-      <div class="hl-feature">
-        <div class="hl-big">
-          <span class="hl-num">80K+</span>
-          <span class="hl-cap">Spotify streams on breakout single “RESPECT MY CRAFT”</span>
-        </div>
-        <div class="hl-big">
-          <span class="hl-num hl-word">Grammy U</span>
-          <span class="hl-cap">Mentee, 2026–2027. Selected by the Recording Academy Texas Chapter for mentorship and industry development.</span>
-        </div>
-      </div>
-      <dl class="credits">
-        <div><dt>Engineering credits</dt><dd>Recording and mix engineer for Memphis rap standout Lil Migo (“#8” ft. Lil Bubbaa) and Marvel.</dd></div>
-        <div><dt>Production credits</dt><dd>Produced tracks for Kay Rixann (“Free Smoke”), GirlHeFunny1x and Yonaa.bae.</dd></div>
-        <div><dt>Austin scene</dt><dd>Official artist and engineer on the Underground Voices Live roster, with production featured on The Step Up and NO CIVILIANS CYPHER.</dd></div>
-      </dl>
     </section>
 
     <!-- MUSIC -->
-    <section class="scene music" id="music" aria-labelledby="music-title">
-      <h2 id="music-title" class="display">Discography</h2>
-      <div class="disco">
-        <div>
-          <h3 class="sub">Recent projects, 2026</h3>
-          <ul class="releases">
-            <li class="release"><span class="cover c1" aria-hidden="true">EV</span><div><strong>EVOLUTION</strong><span>Album</span></div></li>
-            <li class="release"><span class="cover c2" aria-hidden="true">TR</span><div><strong>TRIMMEST</strong><span>Album</span></div></li>
-            <li class="release"><span class="cover c3" aria-hidden="true">BCD</span><div><strong>Behind Closed Doors</strong><span>EP, with lead single “My Back”</span></div></li>
-          </ul>
+    <section class="section music" id="music" aria-labelledby="music-title">
+      <h2 id="music-title" class="h2">Music</h2>
+
+      <div class="crown">
+        <div class="crown-art" aria-hidden="true">
+          <svg viewBox="0 0 200 120"><path d="M10 105 L22 30 L62 72 L100 14 L138 72 L178 30 L190 105 Z"/><rect x="10" y="108" width="180" height="8"/></svg>
+          <span>Crown Heavy</span>
         </div>
-        <div>
-          <h3 class="sub">Fan favorites &amp; essentials</h3>
-          <ol class="tracks">
-            <li><strong>RESPECT MY CRAFT</strong><span>80,000+ streams</span></li>
-            <li><strong>EMS / DECLINED SERVICES</strong></li>
-            <li><strong>GROUND ZERO</strong></li>
-            <li><strong>Da Universe</strong></li>
-            <li><strong>The Good Days</strong><span>2021 project</span></li>
-          </ol>
+        <div class="crown-copy">
+          <p class="eyebrow-gold">Incoming</p>
+          <h3 class="h3">Crown Heavy</h3>
+          <p>The official album. Release date, tracklist and lead single will be announced here first.</p>
+          <form class="signup" data-form="signup" novalidate>
+            <label for="signup-email" class="visually-hidden">Email address</label>
+            <input id="signup-email" type="email" name="email" placeholder="Your email" autocomplete="email" required>
+            <button class="btn btn-gold" type="submit">Notify me</button>
+            <p class="form-note" role="status" aria-live="polite"></p>
+          </form>
         </div>
       </div>
-      <div class="listen">
-        <a class="btn btn-gold" href="https://open.spotify.com/search/PlentyDa1" target="_blank" rel="noopener">Listen on Spotify</a>
-        <a class="btn btn-ghost" href="https://soundcloud.com/search?q=lil%20Plenty" target="_blank" rel="noopener">SoundCloud</a>
+
+      <h3 class="h4">Out now, 2026</h3>
+      <ul class="covers">
+        <li class="cov cov-evo">
+          <div class="cov-art" aria-hidden="true"><span>EVO<br>LUTION</span></div>
+          <p class="cov-title">EVOLUTION</p><p class="cov-type">Album</p>
+        </li>
+        <li class="cov cov-trim">
+          <div class="cov-art" aria-hidden="true"><span>TRIM<br>MEST</span></div>
+          <p class="cov-title">TRIMMEST</p><p class="cov-type">Album</p>
+        </li>
+        <li class="cov cov-bcd">
+          <div class="cov-art" aria-hidden="true"><span>Behind<br>Closed<br>Doors</span></div>
+          <p class="cov-title">Behind Closed Doors</p><p class="cov-type">EP, lead single “My Back”</p>
+        </li>
+      </ul>
+
+      <div class="essentials">
+        <h3 class="h4">Fan favorites &amp; essentials</h3>
+        <ol class="tracklist">
+          <li><span class="tn">A1</span><strong>RESPECT MY CRAFT</strong><span class="tag">80K+ streams</span></li>
+          <li><span class="tn">A2</span><strong>EMS / DECLINED SERVICES</strong></li>
+          <li><span class="tn">A3</span><strong>GROUND ZERO</strong></li>
+          <li><span class="tn">B1</span><strong>Da Universe</strong></li>
+          <li><span class="tn">B2</span><strong>The Good Days</strong><span class="tag">2021 project</span></li>
+        </ol>
+        <div class="listen">
+          <a class="btn btn-gold" href="https://open.spotify.com/search/PlentyDa1" target="_blank" rel="noopener">Spotify</a>
+          <a class="btn btn-line" href="https://soundcloud.com/search?q=lil%20Plenty" target="_blank" rel="noopener">SoundCloud</a>
+        </div>
       </div>
     </section>
 
-    <!-- SERVICES -->
-    <section class="scene services-scene" id="services" aria-labelledby="svc-title">
-      <h2 id="svc-title" class="display">Studio &amp; production</h2>
-      <p class="lede narrow">Looking for clean vocals, custom production or a full-session engineer in ATX? Work directly with PlentyDa1.</p>
-      <dl class="services">
-        <div><dt>Recording &amp; engineering</dt><dd>Professional tracking, custom Logic Pro vocal chains and presets, and vocal direction in Austin, TX.</dd></div>
-        <div><dt>Mixing &amp; mastering</dt><dd>Clear, punchy, streaming-ready mixes for rap, trap and R&amp;B records.</dd></div>
-        <div><dt>Custom beats</dt><dd>Prod. Plentiful: exclusive beats, lease packs and instrumentals built around your vocal style.</dd></div>
-        <div><dt>Songwriting &amp; hooks</dt><dd>Reference tracks, melody development and co-writing support.</dd></div>
-      </dl>
-      <p class="remote">Local sessions in Austin. Remote mixing and beats worldwide.</p>
+    <!-- VISUALS -->
+    <section class="section visuals" id="visuals" aria-labelledby="visuals-title">
+      <h2 id="visuals-title" class="h2">Visuals</h2>
+      <div class="screens">
+        <figure class="screen screen-main">
+          <div class="frame"><span class="play" aria-hidden="true"></span><p class="hud">CAM 01</p></div>
+          <figcaption><strong>Die Tryin</strong></figcaption>
+        </figure>
+        <figure class="screen">
+          <div class="frame"><span class="play" aria-hidden="true"></span><p class="hud">CAM 02</p></div>
+          <figcaption><strong>Be About It</strong></figcaption>
+        </figure>
+        <figure class="screen">
+          <div class="frame"><span class="play" aria-hidden="true"></span><p class="hud">CAM 03</p></div>
+          <figcaption><strong>Jealousy</strong></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- STUDIO -->
+    <section class="section studio" id="studio" aria-labelledby="studio-title">
+      <div class="studio-head">
+        <h2 id="studio-title" class="h2">Studio &amp; production</h2>
+        <p class="lede">Looking for clean vocals, custom production or a full-session engineer in ATX? Work directly with PlentyDa1. Local sessions in Austin, remote mixing and beats worldwide.</p>
+      </div>
+      <div class="console">
+        <article class="strip">
+          <p class="ch">CH 1</p>
+          <div class="fader" aria-hidden="true"><i style="--lvl:78%"></i></div>
+          <h3>Recording &amp; engineering</h3>
+          <p>Professional tracking, custom Logic Pro vocal chains and presets, and vocal direction in Austin, TX.</p>
+        </article>
+        <article class="strip">
+          <p class="ch">CH 2</p>
+          <div class="fader" aria-hidden="true"><i style="--lvl:64%"></i></div>
+          <h3>Mixing &amp; mastering</h3>
+          <p>Clarity, punch and streaming-ready loudness for rap, trap and R&amp;B records.</p>
+        </article>
+        <article class="strip">
+          <p class="ch">CH 3</p>
+          <div class="fader" aria-hidden="true"><i style="--lvl:88%"></i></div>
+          <h3>Custom beats</h3>
+          <p>Prod. Plentiful: exclusive beats, lease packs and instrumentals built around your vocal style.</p>
+        </article>
+        <article class="strip">
+          <p class="ch">CH 4</p>
+          <div class="fader" aria-hidden="true"><i style="--lvl:56%"></i></div>
+          <h3>Songwriting &amp; hooks</h3>
+          <p>Reference tracks, melody development and co-writing support.</p>
+        </article>
+      </div>
       <a class="btn btn-gold" href="#booking">Ask for rates &amp; availability</a>
     </section>
 
-    <!-- TESTIMONIALS -->
-    <section class="scene quotes" aria-labelledby="quotes-title">
+    <!-- QUOTES -->
+    <section class="section quotes" aria-labelledby="quotes-title">
       <h2 id="quotes-title" class="visually-hidden">What people say</h2>
       <figure class="quote">
         <blockquote>Dope engineer, producer, and artist bringing real energy to the Austin underground.</blockquote>
-        <figcaption>Underground Voices Live (ATX)</figcaption>
+        <figcaption>Underground Voices Live, ATX</figcaption>
       </figure>
       <figure class="quote">
         <blockquote>Helped dial in custom vocal presets and templates in Logic Pro during our studio sessions.</blockquote>
@@ -139,10 +267,45 @@
       </figure>
     </section>
 
+    <!-- MERCH -->
+    <section class="section merch" id="merch" aria-labelledby="merch-title">
+      <div class="merch-copy">
+        <h2 id="merch-title" class="h2">Merch</h2>
+        <p class="lede">Limited streetwear drops in small runs, starting with the half-cut hoodie.</p>
+        <p>The first drop is made to order. Get on the list for first access.</p>
+        <a class="btn btn-line" href="#music">Join the drop list</a>
+      </div>
+      <div class="hoodie" aria-hidden="true">
+        <svg viewBox="0 0 200 170">
+          <path class="body" d="M70 20 Q100 0 130 20 L160 35 L185 100 L160 108 L150 75 L150 115 L50 115 L50 75 L40 108 L15 100 L40 35 Z"/>
+          <path class="hood" d="M82 20 Q100 45 118 20"/>
+          <line class="cut" x1="50" y1="115" x2="150" y2="115"/>
+          <text x="100" y="72" text-anchor="middle">PD1</text>
+        </svg>
+        <p>Half-cut hoodie. Drop 01.</p>
+      </div>
+    </section>
+
+    <!-- PRESS -->
+    <section class="section press" id="press" aria-labelledby="press-title">
+      <h2 id="press-title" class="h2">Press kit</h2>
+      <div class="press-grid">
+        <p class="lede">For media, promoters, agents, labels and brands. Bio, approved photos, music and video links, credits and contacts.</p>
+        <ul class="press-list">
+          <li>Short and long bio</li>
+          <li>High-resolution press photos</li>
+          <li>Music and video links</li>
+          <li>Production and engineering credits</li>
+          <li>Booking and business contacts</li>
+        </ul>
+      </div>
+      <a class="btn btn-line" href="#booking" data-inquiry="Show, press or brand partnership">Request the press kit</a>
+    </section>
+
     <!-- BOOKING -->
-    <section class="scene booking" id="booking" aria-labelledby="booking-title">
-      <h2 id="booking-title" class="display">Book a session</h2>
-      <p class="lede narrow">Studio time, beats, mixing, features or shows. Send the details and PlentyDa1 will reply with rates and availability.</p>
+    <section class="section booking" id="booking" aria-labelledby="booking-title">
+      <h2 id="booking-title" class="h2">Book PlentyDa1</h2>
+      <p class="lede">Studio time, beats, mixing, features, shows and press. Send the details and you'll get rates and availability by email.</p>
       <form class="inquiry" data-form="inquiry" novalidate>
         <div class="field">
           <label for="f-name">Name or artist name</label>
@@ -166,9 +329,9 @@
           </select>
         </div>
         <div class="field">
-          <label for="f-where">Session type</label>
+          <label for="f-where">Session</label>
           <select id="f-where" name="where">
-            <option>In person (Austin, TX)</option>
+            <option>In person, Austin TX</option>
             <option>Remote</option>
           </select>
         </div>
@@ -184,8 +347,8 @@
     </section>
 
     <!-- CONNECT -->
-    <section class="scene connect" id="connect" aria-labelledby="connect-title">
-      <h2 id="connect-title" class="display">Connect &amp; stream</h2>
+    <section class="section connect" id="connect" aria-labelledby="connect-title">
+      <h2 id="connect-title" class="h2">Connect &amp; stream</h2>
       <ul class="socials">
         <li><a href="https://www.instagram.com/plentyda1/" target="_blank" rel="noopener"><span>Instagram</span>@plentyda1</a></li>
         <li><a href="https://open.spotify.com/search/PlentyDa1" target="_blank" rel="noopener"><span>Spotify</span>PlentyDa1</a></li>
@@ -199,8 +362,10 @@
 
   <footer class="site-footer">
     <p class="footer-mark">PlentyDa1</p>
-    <p>Killeen roots. Austin sound. Industry ready.</p>
-    <p class="footer-small">© <span data-year></span> PlentyDa1. Branding and site by ConVo Neighborhood.</p>
+    <div class="footer-row">
+      <p>Killeen roots. Austin sound. Industry ready.</p>
+      <p class="footer-small">© <span data-year></span> PlentyDa1. Branding and site by ConVo Neighborhood.</p>
+    </div>
   </footer>
 
   <script src="script.js"></script>

@@ -34,7 +34,7 @@ document.querySelectorAll('form[data-form]').forEach((form) => {
     }
     note.classList.remove('error');
     note.textContent = form.dataset.form === 'signup'
-      ? "You're on the list."
+      ? "You're on the list. You'll hear about Crown Heavy and merch drops first."
       : 'Inquiry sent. PlentyDa1 will reply by email with rates and availability.';
     form.reset();
   });
@@ -47,3 +47,16 @@ document.querySelectorAll('[data-placeholder]').forEach((a) => {
 });
 
 document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = new Date().getFullYear(); });
+
+// Overseer timecode
+const tc = document.querySelector('[data-timecode]');
+if (tc) {
+  const start = performance.now();
+  const pad = (n) => String(n).padStart(2, '0');
+  const tick = () => {
+    const t = (performance.now() - start) / 1000;
+    tc.textContent = `${pad(Math.floor(t / 3600))}:${pad(Math.floor(t / 60) % 60)}:${pad(Math.floor(t) % 60)}:${pad(Math.floor((t % 1) * 24))}`;
+    requestAnimationFrame(tick);
+  };
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) tick();
+}
