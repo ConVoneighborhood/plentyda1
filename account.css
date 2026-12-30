@@ -1,0 +1,23 @@
+.account { min-height: 100svh; padding: 8rem var(--pad) 5rem; max-width: 44rem; }
+.account section, .account form, .ways, #invite-result { display: grid; gap: 1rem; justify-items: stretch; }
+.account [hidden] { display: none !important; }
+.account .h3 { font-size: clamp(2.2rem, 7vw, 3.6rem); }
+.account .btn { min-height: 3.25rem; text-align: center; }
+.account .btn:disabled { opacity: .45; cursor: not-allowed; background: transparent; color: var(--bone); }
+.account label { color: var(--fog); }
+.account input, .account select { width: 100%; min-height: 3.25rem; padding: .7rem 1rem; font: inherit; color: var(--bone); background: var(--steel); border: 1px solid #56606b; border-radius: 0; }
+.account form { margin-top: 1rem; }
+.account p { margin: 0; }
+.status:empty { display: none; }
+.status { margin-bottom: 1.25rem !important; }
+.status.bad { color: #ff8a82; }
+.small { color: var(--fog); font-size: 1rem; }
+.note { border: 1px solid var(--gold-dim); padding: 1rem 1.1rem; }
+.who { display: grid; overflow-wrap: anywhere; }
+.who span { color: var(--gold); }
+.rows { list-style: none; margin: 0; padding: 0; }
+.rows li { border-top: 1px solid var(--line); padding: .8rem 0; display: flex; justify-content: space-between; gap: 1rem; }
+.rows span { color: var(--fog); text-align: right; }
+#catalog, #invite-form { margin: 1.5rem 0; }
+.back { color: var(--fog); text-decoration: none; padding: .6rem 0; }
+.back:hover { color: var(--bone); }
